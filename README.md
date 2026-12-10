@@ -1,4 +1,4 @@
-![Uploading image_f23d3528.jpg…]()
+<img width="1344" height="756" alt="image_f23d3528" src="https://github.com/user-attachments/assets/e19c50cb-15b9-42b6-9df5-a486c6ac5f91" />
 
 # Fix Laptop Screen Brightness Keys on Ubuntu / Linux
 
