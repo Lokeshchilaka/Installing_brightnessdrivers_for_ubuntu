@@ -1,3 +1,5 @@
+![Uploading image_f23d3528.jpg…]()
+
 # Fix Laptop Screen Brightness Keys on Ubuntu / Linux
 
 ## Overview
